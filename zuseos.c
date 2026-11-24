@@ -1,4 +1,4 @@
-//ZuseOS, zuseos.c, a generalized cognitive artificial intelligence with memory and spreading activation by Arsene Denisov, a cybersecurity expert, GNU GPL license
+//ZuseOS, zuseos.c, cognitive artificial intelligence with memory and spreading activation by Arsene Denisov, known online as anpo, the inventor of cognitive artificial intelligence, GNU GPL license
 //unary
 //alpha version, GNU GPL license
 //Dao Tao trou de rev myth of Er yuga
