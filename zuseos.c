@@ -25,7 +25,7 @@ char **verticeArray;
 
 
 // Function to swap two elements
-void swap(int *a, int *b)
+int swap(int *a, int *b)
 {
     int temp = *a;
     *a = *b;
@@ -33,8 +33,9 @@ void swap(int *a, int *b)
 }
 
 // Function to print the current permutation
-void printArray(int arr[], int size) {
-    for (int i = 0; i < size; i++) {
+int printArray(int arr[], int size) {
+    for (int i = 0; i < size; i++)
+    {
         printf("%d ", arr[i]);
     }
     printf("\n");
@@ -42,14 +43,16 @@ void printArray(int arr[], int size) {
 
 
 // Backtracking function to generate permutations
-void permute(int arr[], int start, int end) {
-    if (start == end) {
+int permute(int arr[], int start, int end) {
+    if (start == end)
+    {
         // Base case: we've fixed all positions, print the permutation
         printArray(arr, end);
         return;
     }
 
-    for (int i = start; i < end; i++) {
+    for (int i = start; i < end; i++)
+    {
         // Swap the element at 'start' with the element at 'i'
         swap(&arr[start], &arr[i]);
 
@@ -205,8 +208,6 @@ int universal_wave_function()
 int main()
 {
     build_adjacency_array();
-    //int *primeArray = first_n_prime_generator(5);
-    //permute(primeArray, 0, sizeof(primeArray));
 
     printf("ZuseOS, generalized cognitive artificial intelligence alpha version by Denisov Arsene\n");
     system("pause");
