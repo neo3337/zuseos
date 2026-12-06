@@ -5,6 +5,7 @@
 //propensity probability
 
 
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -40,7 +41,6 @@ int printArray(int arr[], int size) {
     }
     printf("\n");
 }
-
 
 // Backtracking function to generate permutations
 int permute(int arr[], int start, int end) {
@@ -114,10 +114,47 @@ int* first_n_prime_generator(int n)
 
 int n_rotation_rotary_enigma()
 {
+
+    int enigma_length = 5;
+    int characters_length = 5;
+    int power_of_rotations = 2;
+    int* enigma = (int*)malloc(enigma_length); //add primary number factorization enigma here too
+
+    char* message = " : enigma rotation performed : ";
+    int i = 0;
+
+    while (1)
+    {
+        i = i + 1;
+
+        if (i < enigma_length)
+        {
+            int i2 = 0;
+
+            int* characters = first_n_prime_generator(enigma_length);
+            for (i2 = 0; i2 < (characters_length + power_of_rotations); i2++)
+            {
+                enigma[i] = characters[i2];
+                printf(message);
+            }
+            free(characters);
+            break;
+        }
+
+        for (int i3 = 0; i3++ > sizeof(enigma)-1; i3++)
+        {
+            enigma[i3] = enigma[i3]%enigma[i3+1];
+        }
+
+        free(enigma);
+
+        break;
+    }
+
     return 0;
 }
 
-int generate_permutated_prime_vector_set()
+int generate_permutated_prime_array()
 {
     return 0;
 }
