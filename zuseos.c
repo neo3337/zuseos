@@ -83,7 +83,6 @@ int isPrime(int n)
     return 1;
 }
 
-
 int* first_n_prime_generator(int n)
 {
     int* primes = (int*)malloc(sizeof(int)*n);
@@ -238,6 +237,11 @@ int spreading_activation_algorithm()
 }
 
 int universal_wave_function()
+{
+    return 0;
+}
+
+int elan_vital_gatherer()
 {
     return 0;
 }
