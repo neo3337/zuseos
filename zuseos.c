@@ -14,6 +14,8 @@
 
 
 //to do: calculate weights with medium long distances
+//to do: add words with weights
+
 
 char text[] = "This is the text to train the artificial intelligence on";
 
@@ -24,6 +26,14 @@ int** adjacencyMatrix;
 int** permutatedPrimeVectorSet;
 char **verticeArray;
 
+
+int wordSize;
+int wordWeight;
+
+for (int i = 0; i < size; i++)
+{
+    (char *)malloc();
+}
 
 // Function to swap two elements
 int swap(int *a, int *b)
