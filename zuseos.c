@@ -27,8 +27,8 @@ int** permutatedPrimeVectorSet;
 char **verticeArray;
 
 
-int wordSize;
-int wordWeight;
+int* wordSize;
+int* wordWeight;
 
 for (int i = 0; i < size; i++)
 {
